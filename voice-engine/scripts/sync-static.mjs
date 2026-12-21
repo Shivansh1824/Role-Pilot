@@ -26,8 +26,8 @@ for (const file of files) {
   }
 }
 
-// 2. Copy directories: css, js, images, extra
-const dirsToCopy = ['css', 'js', 'images', 'extra'];
+// 2. Copy directories: css, js, images
+const dirsToCopy = ['css', 'js', 'images'];
 for (const dir of dirsToCopy) {
   const srcDir = path.join(rootDir, dir);
   const destDir = path.join(publicDir, dir);
