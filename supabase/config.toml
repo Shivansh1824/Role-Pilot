@@ -383,30 +383,8 @@ s3_access_key = "env(S3_ACCESS_KEY)"
 # Configures AWS_SECRET_ACCESS_KEY for S3 bucket
 s3_secret_key = "env(S3_SECRET_KEY)"
 
-[functions.evaluate-resume]
-enabled = true
-verify_jwt = true
-import_map = "./functions/evaluate-resume/deno.json"
-# Uncomment to specify a custom file path to the entrypoint.
-# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/evaluate-resume/index.ts"
-# Specifies static files to be bundled with the function. Supports glob patterns.
-# For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/evaluate-resume/*.html" ]
-
 [functions.skill-checker]
 enabled = true
 verify_jwt = true
 import_map = "./functions/skill-checker/deno.json"
 entrypoint = "./functions/skill-checker/index.ts"
-
-[functions.validate-inputs]
-enabled = true
-verify_jwt = true
-import_map = "./functions/validate-inputs/deno.json"
-# Uncomment to specify a custom file path to the entrypoint.
-# Supported file extensions are: .ts, .js, .mjs, .jsx, .tsx
-entrypoint = "./functions/validate-inputs/index.ts"
-# Specifies static files to be bundled with the function. Supports glob patterns.
-# For example, if you want to serve static HTML pages in your function:
-# static_files = [ "./functions/validate-inputs/*.html" ]
